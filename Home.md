@@ -9,3 +9,13 @@ Database Design Goal
 UI
 
 - Use Java FX (need to upgrade java to 8)
+
+Interesting Queries
+
+- Most plays over time period by category (song, artist, album, etc)
+- Biggest drop in plays over time period (song, artist, album, etc)
+- Longest unplayed songs
+- Biggest increases in plays
+- Average number of plays of songs played in unit time
+- Graphs of plays over time between competing categories
+- Rankings by class of date added (year)
