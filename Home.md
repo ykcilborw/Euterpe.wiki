@@ -19,3 +19,8 @@ Interesting Queries
 - Average number of plays of songs played in unit time
 - Graphs of plays over time between competing categories
 - Rankings by class of date added (year)
+
+Notifications
+
+- When category passes in ranking another for all time (should be meaningful, not going from 1 play from 0)
+- End of year awards (artist, song, album)
