@@ -6,6 +6,8 @@ Database Design Goal
 
 - Consider using DBUnit to audit DB class (http://www.marcphilipp.de/blog/2012/03/13/database-tests-with-dbunit-part-1/)
 
+- Need to create properties table (chart history start timestamp, most recently created historical chart timestamp)
+
 UI
 
 - Use Java FX (need to upgrade java to 8)
